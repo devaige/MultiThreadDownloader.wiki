@@ -1,5 +1,5 @@
 ## 英文文档
-
+[How to compile](https://github.com/AigeStudio/MultiThreadDownloader/wiki/Compile)
 ***
 
 ## CN DOC
