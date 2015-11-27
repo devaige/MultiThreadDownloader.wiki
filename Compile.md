@@ -1,12 +1,12 @@
 ## Choice A:Compile from maven center
 ```gradle
-compile 'cn.aigestudio.downloader:Downloader:1.4.1'
+compile 'cn.aigestudio.downloader:Downloader:1.4.2'
 ```
 
 ***
 
 ## Choice B:Imoprt .aar
-Download aar from：[Downloader-1.4.1.aar ](https://bintray.com/artifact/download/aigestudio/maven/cn/aigestudio/downloader/Downloader/1.4.1/Downloader-1.4.1.aar)
+Download aar from：[Downloader-1.4.2.aar ](https://bintray.com/artifact/download/aigestudio/maven/cn/aigestudio/downloader/Downloader/1.4.1/Downloader-1.4.1.aar)
 
 ***
 
